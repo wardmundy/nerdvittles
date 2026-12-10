@@ -81,6 +81,13 @@
 .wpzoom-badge-required.has-tooltip {
     position: relative;
     cursor: help;
+    /* A row: in a narrow card the text wraps on its own lines and the "?" stays beside it, instead of dropping
+       to a line of its own inside the pill. */
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    line-height: 1.3;
+    box-sizing: border-box;
 }
 
 .wpzoom-badge-required.has-tooltip::after {
@@ -89,9 +96,10 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex: 0 0 14px;
     width: 14px;
     height: 14px;
-    margin-left: 5px;
+    margin-left: 6px;
     background: rgba(255, 255, 255, 0.2);
     border-radius: 50%;
     font-size: 10px;

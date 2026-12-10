@@ -87,7 +87,7 @@
 	height: 24px;
 	width: 100%;
 	background-color: #FFF;
-	background-image: url(/wp-content/themes/wpzoom-chronicle/functions/wpzoom/components/customizer/assets/css/libs/alpha-color-picker/transparency-grid.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/components/customizer/assets/css/libs/alpha-color-picker/transparency-grid.png);
 	box-shadow: 0 0 5px rgba(0,0,0,0.4) inset;
 	border-radius: 3px;
 	padding: 0;

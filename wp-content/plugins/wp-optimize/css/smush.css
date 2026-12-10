@@ -518,10 +518,11 @@ span#wpo_smush_delete_backup_done {
   font-size: larger;
 }
 
-#smush_stats .wpo_smush_stats_cta_btn {
-  clear: both;
-  display: block;
+#smush-complete-summary .wpo-smush-close-btn-container {
   text-align: center;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #DDD;
 }
 
 #smush_stats .smush_stats_row td:first-child {

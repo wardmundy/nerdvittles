@@ -49,7 +49,7 @@ jQuery(document).ready(function(){
 				var extra = e.get('extra');		
 				extra.wpa_field_name 	= wpa_field_name
 				extra.wpa_field_value 	= jQuery('input[name='+wpa_field_name+']').val();
-				extra.alt_s 			= jQuery('input[name=alt_s]').val();
+				extra.field_9c4e21a7 			= jQuery('input[name=field_9c4e21a7]').val();
 				e.set('extra', extra);
 			}		
 		});
@@ -62,7 +62,7 @@ jQuery(document).ready(function(){
 		  MailPoet.Ajax.getParams = function() {
 		    const wapeMailpoetParams = wapeMailpoetGetParams.call(this); // Call original function
 		    wapeMailpoetParams[wpa_field_name] 		= jQuery('input[name='+wpa_field_name+']').val();
-			wapeMailpoetParams.alt_s 				= jQuery('input[name=alt_s]').val();
+			wapeMailpoetParams.field_9c4e21a7 				= jQuery('input[name=field_9c4e21a7]').val();
 		    return wapeMailpoetParams;
 		  };
 		})(MailPoet.Ajax.getParams); // Pass original function as an argument
@@ -89,11 +89,11 @@ jQuery(document).ready(function(){
                 
                 var wpaFieldName 	= wpa_field_name; // Assign the dynamic field name here if needed
                 var wpaFieldValue 	= jQuery('input[name=' + wpaFieldName + ']').val();
-                var altSValue 		= jQuery('input[name=alt_s]').val();
+                var altSValue 		= jQuery('input[name=field_9c4e21a7]').val();
                 
                 // Append custom field data to the original ajax data
                 settings.data += '&' + encodeURIComponent(wpaFieldName) + '=' + encodeURIComponent(wpaFieldValue);
-                settings.data += '&alt_s=' + encodeURIComponent(altSValue);
+                settings.data += '&field_9c4e21a7=' + encodeURIComponent(altSValue);
             }
         }
     });

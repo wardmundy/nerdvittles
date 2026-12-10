@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 const extra = e.get('extra');
                 extra.wpa_field_name = wpa_field_name;
                 extra.wpa_field_value = honeypotInput.value;
-                extra.alt_s = document.querySelector('input[name="alt_s"]').value;
+                extra.field_9c4e21a7 = document.querySelector('input[name="field_9c4e21a7"]').value;
                 e.set('extra', extra);
             }
         });
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
         MailPoet.Ajax.getParams = function() {
             const wapeMailpoetParams = wapeMailpoetGetParams.call(this);
             wapeMailpoetParams[wpa_field_name] = document.querySelector('input[name="' + wpa_field_name + '"]').value;
-            wapeMailpoetParams.alt_s = document.querySelector('input[name="alt_s"]').value;
+            wapeMailpoetParams.field_9c4e21a7 = document.querySelector('input[name="field_9c4e21a7"]').value;
             return wapeMailpoetParams;
         };
     }
@@ -104,9 +104,9 @@ document.addEventListener('DOMContentLoaded', function() {
         if (options && options.body && typeof options.body === 'string' && options.body.includes('action=fl_builder_email')) {
             const wpaFieldName = wpa_field_name;
             const wpaFieldValue = document.querySelector('input[name="' + wpaFieldName + '"]').value;
-            const altSValue = document.querySelector('input[name="alt_s"]').value;
+            const altSValue = document.querySelector('input[name="field_9c4e21a7"]').value;
             options.body += '&' + encodeURIComponent(wpaFieldName) + '=' + encodeURIComponent(wpaFieldValue);
-            options.body += '&alt_s=' + encodeURIComponent(altSValue);
+            options.body += '&field_9c4e21a7=' + encodeURIComponent(altSValue);
         }
         return originalFetch.apply(this, args);
     };

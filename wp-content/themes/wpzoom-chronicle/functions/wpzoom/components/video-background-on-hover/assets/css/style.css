@@ -369,5 +369,5 @@ body div.wpz-giphy-controller.radio-switcher label {
     right: 0;
     width: 100px;
     height: 36px;
-    background: url('/wp-content/themes/wpzoom-chronicle/functions/wpzoom/components/video-background-on-hover/assets/img/giphy1.png') no-repeat;
+    background: url('https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/components/video-background-on-hover/assets/img/giphy1.png') no-repeat;
 }

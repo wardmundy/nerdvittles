@@ -2947,3 +2947,30 @@ body.wpz-onboard-fullscreen .wpz-onboard_fullscreen-toggle {
         margin-left: 0;
     }
 }
+/* Design cards: the colour schemes a design comes with ('color_schemes' in the theme's design list) */
+.design-color-schemes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -2px 0 12px;
+    font-size: 13px;
+    color: #81909c;
+}
+
+.design-color-schemes-dots {
+    display: inline-flex;
+}
+
+.design-color-schemes-dots span {
+    width: 16px;
+    height: 16px;
+    margin-left: -4px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.design-color-schemes-dots span:first-child {
+    margin-left: 0;
+}

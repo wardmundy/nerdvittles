@@ -13,7 +13,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 /* External */
 .wp_themeSkin .mceExternalToolbar {position:absolute; border-bottom:0; display:none}
 .wp_themeSkin .mceExternalToolbar td.mceToolbar {padding-right:13px;}
-.wp_themeSkin .mceExternalClose {position:absolute; top:3px; right:3px; width:7px; height:7px; background:url(/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) -820px 0}
+.wp_themeSkin .mceExternalClose {position:absolute; top:3px; right:3px; width:7px; height:7px; background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) -820px 0}
 
 /* Layout */
 .wp_themeSkin table.mceToolbar, .wp_themeSkin tr.mceFirst .mceToolbar tr td, .wp_themeSkin tr.mceLast .mceToolbar tr td {border:0; margin:0; padding:0}
@@ -21,13 +21,13 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 .wp_themeSkin .mceIframeContainer {}
 .wp_themeSkin .mceStatusbar {display:block; font-family:'MS Sans Serif',sans-serif,Verdana,Arial; font-size:9pt; line-height:16px; overflow:visible;height:20px;}
 .wp_themeSkin .mceStatusbar div {float:left; padding:2px;}
-.wp_themeSkin .mceStatusbar a.mceResize {display:block; float:right; background:url(/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) -800px 0; width:20px; height:20px; cursor:se-resize}
+.wp_themeSkin .mceStatusbar a.mceResize {display:block; float:right; background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) -800px 0; width:20px; height:20px; cursor:se-resize}
 .wp_themeSkin .mceStatusbar a:hover {text-decoration:underline}
 .wp_themeSkin table.mceToolbar {margin: 0 2px 2px;}
 .wp_themeSkin #content_toolbar1 {margin-top: 2px;}
 .wp_themeSkin .mceToolbar .mceToolbarEndListBox span {display:none}
 .wp_themeSkin span.mceIcon, .wp_themeSkin img.mceIcon {display:block; width:20px; height:20px}
-.wp_themeSkin .mceIcon {background:url(/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) no-repeat 20px 20px}
+.wp_themeSkin .mceIcon {background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) no-repeat 20px 20px}
 
 /* Button */
 .wp_themeSkin .mceButton {
@@ -37,7 +37,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 	cursor: default; 
 	padding: 1px 2px; 
 	margin: 1px; 
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
 	background-position: 2px 1px;
 	background-repeat: no-repeat;
 	-moz-border-radius: 3px;
@@ -73,7 +73,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 	text-align:left; 
 	text-decoration: none !important;
 	width:70px;  
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
 	background-position: 1px 1px;
 	background-repeat: repeat-x;
 	font-family: Tahoma,Verdana,Arial,Helvetica; 
@@ -90,7 +90,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 	width: 14px;
 	height: 20px; 
 	border-collapse: separate;
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
 	background-position: 1px 1px;
 	background-repeat: repeat-x;
 	padding: 1px;
@@ -100,7 +100,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 	display: block;
 	width:14px;
 	height:20px;
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/down_arrow.gif);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/down_arrow.gif);
 	background-position: 2px 1px;
 	background-repeat: no-repeat;
 }
@@ -130,20 +130,20 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 .wp_themeSkin .mceSplitButton a.mceAction {
 	height:20px;
 	width:20px;
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
 	background-position: 1px 1px;
 	background-repeat: repeat-x;
 	padding: 1px 2px;
 }
 .wp_themeSkin .mceSplitButton span.mceAction {
-	background: url(/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) 20px 20px;
+	background: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/img/icons.gif) 20px 20px;
 	width:20px; 
 }
 .wp_themeSkin .mceSplitButton a.mceOpen {
 	width:10px;
 	height:20px;
 	border-collapse:separate;
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/butt2.png);
 	background-position: 1px 1px;
 	background-repeat: repeat-x;
 	padding: 1px;
@@ -151,7 +151,7 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 }
 .wp_themeSkin .mceSplitButton span.mceOpen {
 	width:10px; 
-	background-image: url(/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/down_arrow.gif);
+	background-image: url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/wp_theme/img/down_arrow.gif);
 	background-position: 0px 1px;
 	background-repeat: no-repeat;
 	border-collapse:separate;
@@ -237,14 +237,14 @@ border:0; margin:0; padding:0; white-space:nowrap; text-decoration:none; font-we
 }
 .wp_themeSkin .mceMenuItemTitle span.mceText {font-weight:bold; padding-left:4px}
 .wp_themeSkin .mceMenuItemDisabled .mceText {}
-.wp_themeSkin .mceMenuItemSelected .mceIcon {background:url(/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_check.gif)}
-.wp_themeSkin .mceNoIcons .mceMenuItemSelected a {background:url(/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_arrow.gif) no-repeat -6px center}
+.wp_themeSkin .mceMenuItemSelected .mceIcon {background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_check.gif)}
+.wp_themeSkin .mceNoIcons .mceMenuItemSelected a {background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_arrow.gif) no-repeat -6px center}
 .wp_themeSkin .mceMenu span.mceMenuLine {display:none}
-.wp_themeSkin .mceMenuItemSub a {background:url(/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_arrow.gif) no-repeat top right;}
+.wp_themeSkin .mceMenuItemSub a {background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/menu_arrow.gif) no-repeat top right;}
 
 /* Progress,Resize */
 .wp_themeSkin .mceBlocker {position:absolute; left:0; top:0; z-index:1000; opacity:0.5; filter:alpha(opacity=50); background:#FFF}
-.wp_themeSkin .mceProgress {position:absolute; left:0; top:0; z-index:1001; background:url(/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/progress.gif) no-repeat; width:32px; height:32px; margin:-16px 0 0 -16px}
+.wp_themeSkin .mceProgress {position:absolute; left:0; top:0; z-index:1001; background:url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/themes/advanced/skins/default/img/progress.gif) no-repeat; width:32px; height:32px; margin:-16px 0 0 -16px}
 .wp_themeSkin .mcePlaceHolder {border:1px dotted gray}
 
 /* Formats */

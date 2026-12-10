@@ -574,13 +574,6 @@
 			$('#wpo_min_cache_total_size').text(response.total_size);
 		}
 
-		// switch for visibility (analytics setting tab).
-		var $analytics = $('#wpo-analytics-hidden-content');
-
-		$('#wpo_enable_analytics').on('change', function () {
-			$analytics.css('display', $(this).prop('checked') ? 'block' : 'none');
-		});
-
 		return this;
 	}
 

@@ -56,8 +56,8 @@ add your styles in Customizer > Additional CSS.
 
 	#header .adv { float: none; clear: both; margin:15px 0 0; }
 
- 	.btn_menu { float: left; display: block; background: url("/wp-content/themes/wpzoom-chronicle/images/menu.png") no-repeat; width: 40px; height: 35px; margin: 10px 10px 10px 0; }
-	#menu .btn_menu { float: none; background: url("/wp-content/themes/wpzoom-chronicle/images/menu.png") no-repeat -69px -56px; }
+ 	.btn_menu { float: left; display: block; background: url("https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/images/menu.png") no-repeat; width: 40px; height: 35px; margin: 10px 10px 10px 0; }
+	#menu .btn_menu { float: none; background: url("https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/images/menu.png") no-repeat -69px -56px; }
 	.mobile-menu  { display: none; }
 	#menu .wrap { border: none; }
 	#menutop #topmenu { width: 100%; }

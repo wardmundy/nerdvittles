@@ -1456,6 +1456,21 @@ var WP_Optimize = function () {
 	});
 
 	$('#settings_form').on('click', '.wpo_save_logging', function() {
+		// Remove duplicate rows for destinations that don't allow_multiple, keeping only the first
+		var seen = {};
+		$('.wpo_logging_row, .wpo_add_logger_form').each(function() {
+			var row = $(this);
+			var destination = row.find('.wpo_logger_type').val() || row.data('id');
+			if (!destination) return;
+			if (wpoptimize.loggers_classes_info[destination] && !wpoptimize.loggers_classes_info[destination].allow_multiple) {
+				if (seen[destination]) {
+					row.remove();
+				} else {
+					seen[destination] = true;
+				}
+			}
+		});
+
 		setTimeout(function(){
 			$('#wp-optimize-save-main-settings').trigger('click');
 		}, 500);
@@ -2095,6 +2110,8 @@ var WP_Optimize = function () {
 		var value = field.val(),
 			validate = field.data('validate');
 
+		value = (null == value) ? '' : value;
+
 		if (!validate && required) {
 			return ('' != value.trim());
 		}
@@ -2458,23 +2475,12 @@ var WPO_Select2 = function () {
  * Init Tooltip Library
  */
 var WPO_Tooltip = function () {
-	if ('function' === typeof jQuery.fn.tooltip) {
-		jQuery(".wpo-tooltip").tooltip({
-			items: "[data-tooltip]",
-			content: function() {
-				return jQuery('<span>').text(jQuery(this).attr("data-tooltip"));
-			},
-			position: {
-				my: "center bottom",
-				at: "center top",
-				collision: "flipfit"
-			},
-			open: function(event, ui) {
-				jQuery(".wpo-tooltip").not(this).tooltip("close");
-			}
-		});
+	if ('function' === typeof wposmush_init_tooltips) {
+		wposmush_init_tooltips();
+	}
 
-		// New: explicit outside-tap/click close, since jQuery UI has no touch equivalent of mouseleave/focusout
+	// Explicit outside-tap/click close, since jQuery UI has no touch equivalent of mouseleave/focusout
+	if ('function' === typeof jQuery.fn.tooltip) {
 		jQuery(document).on("touchstart click", function(e) {
 			if (!jQuery(e.target).closest("[data-tooltip], .ui-tooltip").length) {
 				jQuery(".wpo-tooltip").each(function() {
@@ -2529,7 +2535,7 @@ jQuery(function ($) {
 		e.preventDefault();
 		$('#wp-optimize-logger-settings .save_settings_reminder').after(get_add_logging_form_html());
 
-		filter_select_destinations($('.wpo_logger_type').first());
+		filter_select_destinations($('.wpo_logger_type').last());
 
 		WPO_Select2();
 	});
@@ -2657,15 +2663,24 @@ jQuery(function ($) {
 	function filter_select_destinations(select) {
 		var i,
 			destination,
+			own_value = select.val(),
 			current_destinations = get_current_destinations();
+
+		// reset first, otherwise destinations removed elsewhere stay disabled forever
+		$('option', select).prop('disabled', false);
 
 		for (i in current_destinations) {
 			destination = current_destinations[i];
-			if (wpoptimize.loggers_classes_info[destination].allow_multiple) {
-				$('option[value="'+destination+'"]', select).show();
-			} else {
-				$('option[value="'+destination+'"]', select).hide();
+			// skip this selects own value so editing a row doesn't disable its current choice
+			if (destination === own_value) continue;
+			if (!wpoptimize.loggers_classes_info[destination].allow_multiple) {
+				$('option[value="'+destination+'"]', select).prop('disabled', true);
 			}
+		}
+
+		// Select2 caches rendered options at init time; this forces it to re-read them
+		if (select.hasClass('select2-hidden-accessible')) {
+			select.trigger('change.select2');
 		}
 	}
 

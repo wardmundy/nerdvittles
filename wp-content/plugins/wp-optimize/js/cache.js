@@ -6,8 +6,7 @@ var WP_Optimize_Cache = function () {
 	var heartbeat = WP_Optimize_Heartbeat();
 	var heartbeat_agents = [];
 
-	var browser_cache_enable_btn = $('#wp_optimize_browser_cache_enable'),
-		purge_cache_btn = $('#wp-optimize-purge-cache'),
+	var purge_cache_btn = $('#wp-optimize-purge-cache'),
 		enable_page_caching_switch = $('#enable_page_caching'),
 		page_cache_length_value_inp = $('#page_cache_length_value');
 
@@ -44,18 +43,44 @@ var WP_Optimize_Cache = function () {
 	$('body').on('wpo_purge_cache', function() {
 		purge_cache_btn.trigger('click');
 	});
+	
+	/**
+	 * Update browser static cache tab when activated
+	 */
+	$('#wp-optimize-wrap').on('tab-change/wpo_cache/settings', function() {
+		if (!$('#wp-optimize-nav-tab-wpo_cache-settings').data('activated')) {
+			$('#wp-optimize-nav-tab-wpo_cache-settings').data('activated', true);
+			update_browser_cache_panel();
+		}
+	});
 
 	/**
-	 * Trigger click Browser cache button if user push Enter and form start submitting.
+	 * Update browser cache tab content
 	 */
-	browser_cache_enable_btn.closest('form').on(
-		'submit',
-		function(e) {
-			e.preventDefault();
-			browser_cache_enable_btn.trigger('click');
-			return false;
-		}
-	);
+	function update_browser_cache_panel() {
+		$('#browser_cache_control_panel .wpo_shade').removeClass('hidden');
+		send_command('get_browser_cache_control_panel', {}, function(response) {
+			$('#browser_cache_control_panel').html(response.browser_cache_control_panel);
+
+			/**
+			 * Trigger click Browser cache button if user push Enter and form start submitting.
+			 */
+			$('#browser_cache_control_panel').on(
+				'submit',
+				'form',
+				function(e) {
+					e.preventDefault();
+					$('#wp_optimize_browser_cache_enable').trigger('click');
+					return false;
+				}
+			);
+			
+		}).fail(function() {
+			alert(wpoptimize.error_unexpected_response);
+		}).always(function() {
+			$('#browser_cache_control_panel .wpo_shade').addClass('hidden');
+		});
+	}
 
 	/**
 	 * Disable or enable preload cache lifespan value
@@ -174,7 +199,7 @@ var WP_Optimize_Cache = function () {
 	/**
 	 * Handle Enable browser cache button click.
 	 */
-	browser_cache_enable_btn.on('click', function() {
+	$('#browser_cache_control_panel').on('click', '#wp_optimize_browser_cache_enable', function() {
 		var browser_cache_expire_days_el = $('#wpo_browser_cache_expire_days'),
 			browser_cache_expire_hours_el = $('#wpo_browser_cache_expire_hours'),
 			browser_cache_expire_days = parseInt(browser_cache_expire_days_el.val(), 10),

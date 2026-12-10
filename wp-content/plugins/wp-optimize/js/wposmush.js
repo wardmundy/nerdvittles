@@ -1,5 +1,24 @@
+function wposmush_init_tooltips(context) {
+	if ('function' !== typeof jQuery.fn.tooltip) return;
+	var $context = context ? jQuery(context) : jQuery(document);
+	$context.find('.wpo-tooltip').not('[data-ui-tooltip-init]').tooltip({
+		items: '[data-tooltip]',
+		content: function() {
+			return jQuery('<span>').text(jQuery(this).attr('data-tooltip'));
+		},
+		show: false,
+		hide: false,
+		position: {
+			my: 'center bottom',
+			at: 'center top',
+			collision: 'flipfit'
+		}
+	}).attr('data-ui-tooltip-init', '1');
+}
+
 jQuery(function($) {
 	WP_Optimize_Smush = WP_Optimize_Smush();
+	wposmush_init_tooltips();
 });
 
 var WP_Optimize_Smush = function() {
@@ -1020,7 +1039,8 @@ var WP_Optimize_Smush = function() {
 	function update_media_library_screen(smush_details) {
 		for (var image_id in smush_details) {
 			if(smush_details.hasOwnProperty(image_id)) {
-				$('#post-' + image_id + ' .column-wpo_smush').html(smush_details[image_id]);
+				var $col = $('#post-' + image_id + ' .column-wpo_smush').html(smush_details[image_id]);
+				wposmush_init_tooltips($col[0]);
 			}
 		}
 		reset_bulk_actions_dropdown();
@@ -1324,7 +1344,9 @@ var WP_Optimize_Smush = function() {
 	 * @param {string} html
 	 */
 	function update_smush_information_media_library_column(blog_id, image_id, html) {
-		$(['.wpo-smush-media-library-column[data-blog="',blog_id,'"][data-id="',image_id,'"]'].join('')).parent().html(html);
+		var $parent = $(['.wpo-smush-media-library-column[data-blog="',blog_id,'"][data-id="',image_id,'"]'].join('')).parent();
+		$parent.html(html);
+		wposmush_init_tooltips($parent[0]);
 	}
 
 	/**

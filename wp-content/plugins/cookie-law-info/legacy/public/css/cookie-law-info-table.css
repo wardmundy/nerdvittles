@@ -57,7 +57,7 @@ table.cookielawinfo-winter caption {text-align: left; text-transform: uppercase;
 table.cookielawinfo-winter thead th {background: #3A4856; padding: 15px 10px; color: #fff; text-align: left; font-weight: normal;}
 table.cookielawinfo-winter tbody {border-left: 1px solid #EAECEE; border-right: 1px solid #EAECEE;}
 table.cookielawinfo-winter tbody {border-bottom: 1px solid #EAECEE;}
-table.cookielawinfo-winter tbody td, table.cookielawinfo-winter tbody th {padding: 10px; background: url("/wp-content/plugins/cookie-law-info/legacy/images/td_back.gif") repeat-x; text-align: left;}
+table.cookielawinfo-winter tbody td, table.cookielawinfo-winter tbody th {padding: 10px; background: url("https://nerdvittles.vercel.app/wp-content/plugins/cookie-law-info/legacy/images/td_back.gif") repeat-x; text-align: left;}
 table.cookielawinfo-winter tbody tr {background: #F3F5F7;}
 table.cookielawinfo-winter tbody tr.odd {background: #F0F2F4;}
 table.cookielawinfo-winter tbody  tr:hover {background: #EAECEE; color: #111;}

@@ -708,7 +708,7 @@ div.wpz-onboard_tab-dashboard {
 }
 
 .zoomForms .screenshot {
-    background: #fff url("/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/tile.png");
+    background: #fff url("https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/tile.png");
     max-width: 600px;
     float: left;
     position: relative;
@@ -949,11 +949,11 @@ div.wpz-onboard_tab-dashboard {
 }
 
 #zoomInfo ul li.activeyes {
-    background: url(/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/yes.png) no-repeat;
+    background: url(https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/yes.png) no-repeat;
 }
 
 #zoomInfo ul li.activeno {
-    background: url(/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/no.png) no-repeat;
+    background: url(https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/no.png) no-repeat;
 }
 
 abbr,
@@ -1017,7 +1017,7 @@ span.abbr {
 }
 
 #zoomWrap .mlu_remove {
-    background: url(/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/no.png) no-repeat;
+    background: url(https://nerdvittles.vercel.app/wp-content/themes/wpzoom-chronicle/functions/wpzoom/assets/images/no.png) no-repeat;
     width: 16px;
     height: 16px;
     display: block;

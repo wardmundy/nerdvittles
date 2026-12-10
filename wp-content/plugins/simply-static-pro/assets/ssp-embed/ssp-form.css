@@ -1,0 +1,19 @@
+html { margin: 0 !important; height: auto !important; min-height: 0 !important; }
+body { margin: 0 !important; background: transparent; height: auto !important; min-height: 0 !important; overflow: visible !important; }
+
+/* Hide site chrome inside the iframe */
+header, footer, #footer, #header, #wpadminbar { display: none !important; }
+hr { display: none; }
+.elementor-message { display: none; }
+
+/* Defensive: ensure form controls and submit buttons are visible */
+textarea, input, select { visibility: visible !important; }
+textarea { display: block !important; min-height: 100px; }
+button[type="submit"], input[type="submit"], .ff-btn-submit {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Ensure outer wrapper never clips content */
+.ssp-form-embed { overflow: visible !important; }

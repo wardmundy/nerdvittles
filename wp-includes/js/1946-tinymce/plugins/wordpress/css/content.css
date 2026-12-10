@@ -8,8 +8,8 @@
 	margin-top: 15px;
 }
 .mceWPmore {
-	background: #ffffff url(/wp-includes/js/1946-tinymce/plugins/wordpress/img/more_bug.gif) no-repeat right top;
+	background: #ffffff url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/plugins/wordpress/img/more_bug.gif) no-repeat right top;
 }
 .mceWPnextpage {
-    background: #ffffff url(/wp-includes/js/1946-tinymce/plugins/wordpress/img/page_bug.gif) no-repeat right top;
+    background: #ffffff url(https://nerdvittles.vercel.app/wp-includes/js/1946-tinymce/plugins/wordpress/img/page_bug.gif) no-repeat right top;
 }
